@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Happy Birthday Subiksha 👑 The Leader</title>
+  <meta name="description" content="Someone left a surprise for the Leader. Tap to open 💝" />
+  <meta property="og:title" content="🎁 A surprise for Subiksha, The Leader" />
+  <meta property="og:description" content="Tap to open your birthday surprise 💝" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1a0838" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Pacifico&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="locked">
+  <div id="stars" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="balloons" aria-hidden="true"></div>
+
+  <!-- ============ INTRO / SURPRISE GATE ============ -->
+  <section id="intro" aria-label="Surprise">
+    <div class="float-hearts" id="floatHearts" aria-hidden="true"></div>
+    <div class="intro-card">
+      <p class="eyebrow">Psst... Subiksha 👀</p>
+      <h1 class="intro-title">Someone left a surprise<br />for <span>the Leader</span></h1>
+
+      <div class="gift" id="gift" aria-hidden="true">
+        <div class="gift-glow"></div>
+        <div class="gift-lid"><div class="bow"></div></div>
+        <div class="gift-box"></div>
+      </div>
+
+      <button id="openBtn" class="cute-btn" type="button">
+        <span class="btn-text">Click me</span> <span class="btn-emoji">💝</span>
+      </button>
+      <p class="hint">turn your sound on 🔊</p>
+    </div>
+  </section>
+
+  <!-- ============ MAIN ============ -->
+  <main id="main" hidden>
+    <button id="soundBtn" class="sound-btn" type="button" aria-label="Mute music">🔊</button>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="avatar-wrap">
+        <div class="avatar-ring"></div>
+        <div class="avatar" role="img" aria-label="Subiksha"></div>
+        <span class="avatar-crown">👑</span>
+      </div>
+
+      <p class="hb-small">Today is all about you ✨</p>
+      <h1 class="hb-title" id="hbTitle" aria-label="Happy Birthday">Happy Birthday</h1>
+
+      <div class="name-wrap">
+        <h2 class="name">Subiksha</h2>
+        <p class="the-leader">The Leader</p>
+      </div>
+
+      <div class="badge"><span>⭐</span> GROUP LEADER <span>⭐</span></div>
+
+      <a class="scroll-cue" href="#leader">
+        <span>there's more</span>
+        <span class="arrow">↓</span>
+      </a>
+    </section>
+
+    <!-- LEADER CARD -->
+    <section class="section" id="leader">
+      <h3 class="section-title reveal">Meet the Leader <span class="emo">😎</span></h3>
+      <p class="section-sub reveal">Official, verified and certified by the whole gang</p>
+
+      <div class="leader-layout">
+        <div class="card-float reveal">
+          <div class="card-wrap" id="cardWrap">
+            <article class="leader-card" id="leaderCard">
+              <div class="inner">
+                <div class="card-head"><span>LEADER CARD</span><span>No. 01</span></div>
+                <div class="card-photo zoomable" data-src="assets/img/subiksha-leader.jpg" data-caption="Swag mode: permanently ON 😎">
+                  <img src="assets/img/subiksha-leader.jpg" alt="Subiksha in her bandana, sunglasses and Chicago jersey" />
+                  <div class="holo"></div>
+                  <span class="rarity">✦ LEGENDARY ✦</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-name">SUBIKSHA</div>
+                  <div class="card-role">👑 The Leader · Group Leader</div>
+                  <div class="stats">
+                    <div class="stat"><span>Swag</span><div class="bar"><i style="--v:100%"></i></div><b>100</b></div>
+                    <div class="stat"><span>Leadership</span><div class="bar"><i style="--v:100%"></i></div><b>100</b></div>
+                    <div class="stat"><span>Attitude</span><div class="bar"><i style="--v:98%"></i></div><b>💯</b></div>
+                    <div class="stat"><span>Friendship</span><div class="bar"><i style="--v:100%"></i></div><b>∞</b></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <ul class="leader-rules reveal">
+          <li><span>👑</span><div><b>Rule #1</b> The Leader is always right.</div></li>
+          <li><span>😎</span><div><b>Rule #2</b> If the Leader is wrong, see Rule #1.</div></li>
+          <li><span>🎉</span><div><b>Rule #3</b> Today the Leader gets everything she wants.</div></li>
+          <li><span>♥️</span><div><b>Rule #4</b> The gang is the gang only because of her.</div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FILM STRIP -->
+    <div class="film" aria-hidden="true">
+      <div class="film-track" id="filmTrack"></div>
+    </div>
+
+    <!-- MEMORIES -->
+    <section class="section" id="memories">
+      <h3 class="section-title reveal">Throwback <span class="emo">🌾</span></h3>
+      <p class="section-sub reveal">That Pongal at school... remember?</p>
+
+      <div class="polaroids">
+        <div class="reveal from-left">
+          <figure class="polaroid zoomable" style="--rot:-5deg" data-src="assets/img/pongal-1.jpg" data-caption="Pongal at school 🌾">
+            <span class="tape"></span>
+            <img src="assets/img/pongal-1.jpg" alt="Pongal celebration at school" loading="lazy" />
+            <figcaption>Pongal at school 🌾</figcaption>
+          </figure>
+        </div>
+        <div class="reveal from-right">
+          <figure class="polaroid zoomable" style="--rot:4deg" data-src="assets/img/pongal-2.jpg" data-caption="Those golden days ✨">
+            <span class="tape"></span>
+            <img src="assets/img/pongal-2.jpg" alt="Another moment from the Pongal celebration" loading="lazy" />
+            <figcaption>Those golden days ✨</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <blockquote class="quote reveal" id="quoteBox">
+        <span class="quote-mark">“</span>
+        <p class="quote-text">
+          <span class="ghost">Happy Birthday leader 🎉 missing that time when the whole group was together.♥️</span>
+          <span id="typed" class="typed"></span>
+        </p>
+      </blockquote>
+    </section>
+
+    <!-- CAKE -->
+    <section class="section cake-section" id="cake">
+      <h3 class="section-title reveal">Make a wish <span class="emo">🎂</span></h3>
+      <p class="section-sub reveal" id="cakeMsg">Close your eyes, make a wish, then tap every candle to blow it out</p>
+
+      <div class="cake reveal" id="cakeEl">
+        <div class="candles" id="candles">
+          <button class="candle" type="button" aria-label="Blow out candle"><span class="flame"></span><span class="smoke"></span></button>
+          <button class="candle" type="button" aria-label="Blow out candle"><span class="flame"></span><span class="smoke"></span></button>
+          <button class="candle" type="button" aria-label="Blow out candle"><span class="flame"></span><span class="smoke"></span></button>
+          <button class="candle" type="button" aria-label="Blow out candle"><span class="flame"></span><span class="smoke"></span></button>
+          <button class="candle" type="button" aria-label="Blow out candle"><span class="flame"></span><span class="smoke"></span></button>
+        </div>
+        <div class="layer top"><span class="drip"></span><span class="sprinkles"></span></div>
+        <div class="layer bottom"><span class="drip"></span><span class="cake-text">Subiksha</span></div>
+        <div class="plate"></div>
+      </div>
+      <button class="ghost-btn" id="relight" type="button" hidden>Light them again 🕯️</button>
+    </section>
+
+    <!-- FLIP CARDS -->
+    <section class="section" id="why">
+      <h3 class="section-title reveal">Why you're our Leader</h3>
+      <p class="section-sub reveal">Tap each card 👇</p>
+
+      <div class="flip-grid">
+        <button class="flip reveal" type="button"><div class="flip-inner">
+          <div class="face front f1"><span class="big">👑</span><span>Born to lead</span></div>
+          <div class="face back">Every gang needs a boss. Ours just happens to be the coolest one.</div>
+        </div></button>
+        <button class="flip reveal" type="button"><div class="flip-inner">
+          <div class="face front f2"><span class="big">😎</span><span>Swag level</span></div>
+          <div class="face back">Unmatched. We have photo proof, scroll back up.</div>
+        </div></button>
+        <button class="flip reveal" type="button"><div class="flip-inner">
+          <div class="face front f3"><span class="big">🤝</span><span>The glue</span></div>
+          <div class="face back">You kept the whole group together. That's what leaders do.</div>
+        </div></button>
+        <button class="flip reveal" type="button"><div class="flip-inner">
+          <div class="face front f4"><span class="big">♥️</span><span>Forever</span></div>
+          <div class="face back">Miles apart or not, you're stuck with us for life.</div>
+        </div></button>
+      </div>
+    </section>
+
+    <!-- FINALE -->
+    <section class="finale" id="finale">
+      <h3 class="section-title reveal">One last thing...</h3>
+      <button class="cute-btn reveal" id="finaleBtn" type="button"><span class="btn-text">Tap for fireworks</span> <span class="btn-emoji">🎆</span></button>
+
+      <div class="final-msg" id="finalMsg">
+        <p class="final-big">Happy Birthday, Leader! <span class="emo">👑</span></p>
+        <p class="final-line">Happy Birthday leader 🎉 missing that time when the whole group was together.♥️</p>
+        <p class="final-line soft">Stay the same: the swag, the attitude and that big heart. The group will always be yours to lead.</p>
+        <p class="sign">with love, the whole gang 💕</p>
+      </div>
+    </section>
+
+    <footer class="foot">made with ♥️ for Subiksha · The Leader</footer>
+    <div class="toast" id="toast">psst... tap anywhere ✨</div>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" type="button" aria-label="Close">✕</button>
+    <figure>
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
